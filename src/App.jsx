@@ -1,5 +1,5 @@
 import Signup from './components/signup/sign'
-import Login from './components/asdasd/Login'
+import Login from './components/asdasd/login'
 import Login2 from './components/login2/login2'
 import { Route, Routes } from 'react-router-dom'
 
